@@ -41,6 +41,28 @@ button,.chip,.rankrow,.nav button,.audbar button,.filters select,.detail select,
 .detailactions{display:flex;align-items:center;gap:8px;flex-shrink:0}.detailactions .detailStep{width:42px;height:42px;min-height:42px;padding:0;border-radius:50%!important;display:grid;place-items:center;background:#303138}.detailactions .detailStep:hover:not(:disabled){background:#484951}.detailactions .detailStep:disabled{opacity:.22;cursor:default}
 
 .shortDescription h3{font-size:15px;margin:0 0 8px;color:#fff}.shortDescription p{font-size:16px;line-height:1.65;margin:0 0 22px}.shortDescription .muted{font-size:12px;line-height:1.5}
+
+/* Fiches : panneau descendant, contenu intégral dans le cadre 1280 × 720. */
+@keyframes detailDown{from{transform:translateY(-105%)}to{transform:translateY(0)}}
+.detail{inset:14px 26px 12px;padding:20px 28px 18px;animation:detailDown .48s cubic-bezier(.2,.8,.2,1) both}
+.detailheader{flex:0 0 auto;gap:14px;min-height:54px}
+.detailheader>div:first-child{min-width:0}
+.detailheader h2{font-size:27px;line-height:1.12;margin:4px 0 0}
+.detailbody{grid-template-columns:1.12fr 1fr;gap:24px;margin-top:14px;overflow:visible;align-items:start}
+.detailbody>div{min-width:0;min-height:0}
+.detailbody h3{font-size:14px;margin:10px 0 6px;line-height:1.25}
+.detailbody p{line-height:1.42}
+.detailbody .shortDescription h3{margin:0 0 7px}
+.detailbody .shortDescription p{font-size:15px;line-height:1.48;margin:0 0 17px}
+.detailbody .shortDescription .muted{font-size:11px;line-height:1.35;margin-bottom:10px}
+.detailbody .source{margin-top:14px}
+.detailbody .costbox{padding:11px 15px;margin-bottom:8px;border-radius:15px}
+.detailbody .costbox p{font-size:12px;line-height:1.35;margin:3px 0}
+.detailbody .costbox h3{font-size:13px;margin:0 0 5px}
+.detailbody .costbox strong{font-size:21px;line-height:1.12;margin:4px 0}
+.detailbody .priorityChoices button{min-height:42px;padding:5px 2px;gap:3px}
+.detailbody textarea#notes{display:block;box-sizing:border-box;height:70px;min-height:70px;max-height:70px;resize:none;font-size:13px;padding:8px 10px;overflow:auto}
+@media(prefers-reduced-motion:reduce){.detail{animation:none}}
 </style></head><body><main id="stage"><div class="progress" id="progress"></div>
 <section class="slide cover"><div class="kicker">WYLO · stratégie de fidélisation</div><h1>Donner envie<br>de revenir<span class="red">.</span></h1><p class="quote">Faire en sorte que les gens ne viennent plus seulement sur WYLO parce qu’ils ont envie d’aller au cinéma,<br><strong class="red">mais qu’ils aient envie d’aller au cinéma parce qu’ils sont venus sur WYLO.</strong></p><p class="muted">Document de réflexion et d’arbitrage entre associés · Novembre 2026</p></section>
 <section class="slide mergedStrategy"><div class="kicker">Stratégie de fidélisation</div><h2>Ne plus attendre l’envie de cinéma<span class="red">.</span></h2><p class="intro">Si WYLO ne sert qu’à demander ou rejoindre une séance, le spectateur ne l’ouvre que lorsqu’il a déjà envie d’aller au cinéma. Notre ambition est d’inverser cette logique : donner envie de consulter régulièrement l’application, pour multiplier les occasions de découvrir un film, de provoquer une demande de séance ou de réserver une place.</p><div class="strategyPath"><span>Curiosité</span><b>→</b><span>Consultation régulière</span><b>→</b><span>Envie de cinéma</span><b>→</b><span>Réservation</span></div><div class="grid4" id="axes"></div><div class="strategyRevenue"><h3>Deux perspectives économiques</h3><div class="revenueCapsules"><div class="revenueCapsule"><p><strong>À court terme :</strong> la fidélisation multiplie les occasions de réservation et donc de commissions.</p></div><div class="revenueCapsule"><p><strong>À terme :</strong> certains développements pourraient aussi générer des revenus autonomes, notamment la billetterie, les services professionnels, l’analyse de données, l’hébergement des films, les partenariats éditoriaux et les événements.</p></div></div></div></section>
